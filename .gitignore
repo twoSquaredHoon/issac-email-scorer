@@ -1,0 +1,11 @@
+output/
+logs/
+.venv/
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+__pycache__/
+*.pyc
